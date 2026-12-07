@@ -16,9 +16,9 @@ Mytv is a powerful Python script designed to manage and validate M3U (IPTV) play
 
 ##  Current Statistics
 
--   📥 Total input streams processed: **25788**
--   ✅ Working and validated streams: **4931**
--   ⚡ Average response time for working streams: **0.47s**
+-   📥 Total input streams processed: **34712**
+-   ✅ Working and validated streams: **4632**
+-   ⚡ Average response time for working streams: **0.51s**
 
 ## ⚙️ How to Use
 
